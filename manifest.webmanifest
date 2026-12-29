@@ -1,0 +1,19 @@
+{
+  "name": "儿科学刷题",
+  "short_name": "儿科刷题",
+  "description": "儿科学刷题：支持离线缓存、滑动切屏、闪卡背题与跨单元模拟卷。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f5fd",
+  "theme_color": "#cc3f76",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
